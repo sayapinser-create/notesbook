@@ -1,0 +1,9 @@
+# Временные файлы и артефакты сборки Visual Studio
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.bak
+*.laccdb
